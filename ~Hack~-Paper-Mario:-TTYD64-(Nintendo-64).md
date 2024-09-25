@@ -15,23 +15,56 @@
 </tr>
 <tr><td>
 
-|Apple|Cake Mix|
-|:--:|:--:|
+<table>
+<tr></tr><tr><td>
+Apple
+</td><td>
+Cake Mix
+</td></tr>
+</table>
+
 </td><td>
 Apple Pie
 </td></tr>
 <tr><td>
 
-|Egg<br>Goomnut<br>Red Berry<br>Yellow Berry<br>Blue Berry|Cake Mix|
-|:--:|:--:|
+<table>
+<tr></tr><tr><td>
+Egg<br>Goomnut<br>Red Berry<br>Yellow Berry<br>Blue Berry
+</td><td>
+Cake Mix
+</td></tr>
+</table>
+
 </td><td>
 Big Cookie
 </td></tr>
 <tr><td>
 
-|Koopa Leaf|Goomnut<br>Red Berry<br>Yellow Berry<br>Blue Berry|
-|:--:|:--:|
-|Strange Leaf|Goomnut<br>Dried Pasta|
+<table>
+<tr></tr><tr><td>
+Goomnut<br>Red Berry<br>Yellow Berry<br>Blue Berry
+</td><td>
+Koopa Leaf
+<tr><td>
+Goomnut<br>Dried Pasta
+</td><td>
+Strange Leaf
+<tr><td>
+Mushroom<br>Volt Shroom<br>Super Shroom<br>Life Shroom<br>Cake Mix<br>Egg<br>Coconut<br>Dried Pasta
+</td><td>
+Iced Potato
+<tr><td>
+Goomnut<br>Volt Shroom<br>Super Shroom<br>Life Shroom
+</td><td>
+Fire Flower
+<tr><td>
+Fried Shroom
+</td><td>
+Potato Salad
+</td></tr>
+</table>
+
 </td><td>
 Bland Meal
 </td></tr>
