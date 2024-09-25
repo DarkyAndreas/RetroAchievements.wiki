@@ -42,7 +42,9 @@ Big Cookie
 <tr><td>
 
 <table>
-<tr></tr><tr><td>
+<tr></tr>
+
+<tr><td>
 Goomnut<br>Red Berry<br>Yellow Berry<br>Blue Berry
 </td><td>
 Koopa Leaf
@@ -62,6 +64,14 @@ Fire Flower
 Fried Shroom
 </td><td>
 Potato Salad
+<tr><td>
+Volt Shroom<br>Dried Pasta
+</td><td>
+Egg
+<tr><td>
+Goomnut<br>Coconut<br>Mushroom<br>Volt Shroom<br>Super Shroom<br>Life Shroom<br>Red Berry<br>Yellow Berry<br>Blue Berry
+</td><td>
+Dried Pasta
 </td></tr>
 </table>
 
