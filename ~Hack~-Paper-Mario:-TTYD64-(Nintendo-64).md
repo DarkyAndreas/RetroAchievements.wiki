@@ -49,9 +49,13 @@ Goomnut<br>Red Berry<br>Yellow Berry<br>Blue Berry
 </td><td>
 Koopa Leaf
 <tr><td>
-Goomnut<br>Dried Pasta
+Goomnut<br>Dried Pasta<br>Fresh Pasta
 </td><td>
 Strange Leaf
+<tr><td>
+Goomnut<br>Dried Pasta<br>Fresh Pasta
+</td><td>
+Golden Leaf
 <tr><td>
 Mushroom<br>Volt Shroom<br>Super Shroom<br>Life Shroom<br>Cake Mix<br>Egg<br>Coconut<br>Dried Pasta
 </td><td>
@@ -72,6 +76,10 @@ Egg
 Goomnut<br>Coconut<br>Mushroom<br>Volt Shroom<br>Super Shroom<br>Life Shroom<br>Red Berry<br>Yellow Berry<br>Blue Berry
 </td><td>
 Dried Pasta
+<tr><td>
+Goomnut<br>Coconut<br>Mushroom<br>Volt Shroom<br>Super Shroom<br>Life Shroom<br>Red Berry<br>Yellow Berry<br>Blue Berry
+</td><td>
+Fresh Pasta
 </td></tr>
 </table>
 
